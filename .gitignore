@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+converter.log
+
+# Environment
+.venv/
+env/
+venv/
+ENV/
+
+# Project Specific
+input/
+output/
+
+# IDE
+.vscode/
+.idea/

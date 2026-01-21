@@ -1,0 +1,3 @@
+# No external dependencies required.
+# Uses Python standard library only (json, logging, pathlib, argparse, etc.)
+# Recommend Python 3.6+

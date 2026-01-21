@@ -16,7 +16,7 @@
 ### 1. Clone Repository
 
 ```bash
-git clone https://github.com/your-username/jsonl_converter.git
+git clone https://github.com/TanatipS3/jsonl_converter.git
 cd jsonl_converter
 ```
 

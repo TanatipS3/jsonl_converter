@@ -11,8 +11,10 @@ venv/
 ENV/
 
 # Project Specific
-input/
-output/
+input/*
+!input/.gitkeep
+output/*
+!output/.gitkeep
 
 # IDE
 .vscode/
